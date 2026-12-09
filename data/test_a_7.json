@@ -1,0 +1,11 @@
+{
+  "PID": "test_a_7",
+  "BALLOT": "A",
+  "PID3_W1": "Democrat",
+  "GENDER_W1": "Trans Man",
+  "INF_RESP_TYPE_W1": "QCL",
+  "INF_OGTEXT_W1": "taylor",
+  "INF_CLEAN_W1": "taylor",
+  "TH_FIRST_COND": "Party",
+  "TH_BLOCK_ID": "NA"
+}
