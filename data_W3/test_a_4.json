@@ -1,0 +1,15 @@
+{
+  "PID": "test_a_4",
+  "BALLOT": "A",
+  "PID3_W1": "Republican",
+  "GENDER_W1": "Cis Woman",
+  "INF_RESP_TYPE_W1": "QCL",
+  "INF_OGTEXT_W1": "jimmy",
+  "INF_CLEAN_W1": "jimmy",
+  "TH_FIRST_COND": "Influencer",
+  "TH_BLOCK_ID": "NA",
+  "INF_TYPE_W2": "UC",
+  "INF_CLEAN_W2": "MrBeast",
+  "STATE_W2": "Texas",
+  "COURT_W2": "Supreme Court of Texas"
+}
